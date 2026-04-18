@@ -1,0 +1,48 @@
+﻿@using SportsGym.Models
+@model GroupTraining
+@{
+    ViewData["Title"] = "Создание групповой тренировки";
+    var trainers = ViewBag.Trainers as List<Trainer>;
+    var halls = ViewBag.Halls as List<GymHall>;
+}
+<h2>Новая тренировка</h2>
+<form method="post">
+    <div class="form-group">
+        <label asp-for="Name"></label>
+        <input asp-for="Name" class="form-control" required />
+    </div>
+    <div class="form-group">
+        <label asp-for="DateTime"></label>
+        <input asp-for="DateTime" type="datetime-local" class="form-control" required />
+    </div>
+    <div class="form-group">
+        <label asp-for="DurationMinutes"></label>
+        <input asp-for="DurationMinutes" class="form-control" required />
+    </div>
+    <div class="form-group">
+        <label>Тренер</label>
+        <select asp-for="TrainerId" class="form-control" required>
+            <option value="">Выберите</option>
+            @foreach (var tr in trainers)
+            {
+                <option value="@tr.Id">@tr.User.FullName - @tr.Specialization</option>
+            }
+        </select>
+    </div>
+    <div class="form-group">
+        <label>Зал</label>
+        <select asp-for="GymHallId" class="form-control" required>
+            <option value="">Выберите</option>
+            @foreach (var h in halls)
+            {
+                <option value="@h.Id">@h.Name (вместимость @h.Capacity)</option>
+            }
+        </select>
+    </div>
+    <div class="form-group">
+        <label asp-for="MaxParticipants"></label>
+        <input asp-for="MaxParticipants" class="form-control" required />
+    </div>
+    <button type="submit" class="btn btn-primary">Создать</button>
+    <a asp-action="Schedule" class="btn btn-secondary">Отмена</a>
+</form>

@@ -1,0 +1,34 @@
+﻿@using SportsGym.ViewModels
+@model EditClientProfileViewModel
+@{
+    ViewData["Title"] = "Мой профиль (клиент)";
+}
+<h2>Редактирование профиля</h2>
+<form method="post">
+    <input type="hidden" asp-for="ClientId" />
+    <div class="form-group">
+        <label asp-for="FullName"></label>
+        <input asp-for="FullName" class="form-control" required />
+    </div>
+    <div class="form-group">
+        <label asp-for="DateOfBirth"></label>
+        <input asp-for="DateOfBirth" type="date" class="form-control" required />
+    </div>
+    <div class="form-group">
+        <label asp-for="Gender"></label>
+        <select asp-for="Gender" class="form-control">
+            <option value="Male">Мужской</option>
+            <option value="Female">Женский</option>
+        </select>
+    </div>
+    <div class="form-group">
+        <label asp-for="Email"></label>
+        <input asp-for="Email" class="form-control" required />
+    </div>
+    <div class="form-group">
+        <label asp-for="PhoneNumber"></label>
+        <input asp-for="PhoneNumber" class="form-control" />
+    </div>
+    <button type="submit" class="btn btn-primary">Сохранить</button>
+    <a asp-controller="Training" asp-action="MyTrainings" class="btn btn-secondary">Отмена</a>
+</form>

@@ -1,0 +1,27 @@
+﻿@using SportsGym.Models
+@{
+    ViewData["Title"] = "Запрос индивидуальной тренировки";
+    var trainers = ViewBag.Trainers as List<Trainer>;
+}
+<h2>Запрос индивидуальной тренировки</h2>
+<form method="post">
+    <div class="form-group">
+        <label>Тренер</label>
+        <select name="trainerId" class="form-control" required>
+            <option value="">Выберите тренера</option>
+            @foreach (var t in trainers)
+            {
+                <option value="@t.Id">@t.User.FullName - @t.Specialization</option>
+            }
+        </select>
+    </div>
+    <div class="form-group">
+        <label>Дата и время</label>
+        <input type="datetime-local" name="dateTime" class="form-control" required />
+    </div>
+    <div class="form-group">
+        <label>Длительность (минут)</label>
+        <input type="number" name="durationMinutes" class="form-control" value="60" required />
+    </div>
+    <button type="submit" class="btn btn-primary">Отправить запрос</button>
+</form>

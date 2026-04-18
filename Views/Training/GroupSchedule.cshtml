@@ -1,0 +1,49 @@
+﻿@using SportsGym.ViewModels
+@model List<GroupScheduleViewModel>
+@{
+    ViewData["Title"] = "Расписание групповых тренировок";
+}
+<h2>Групповые тренировки</h2>
+@if (TempData["Success"] != null)
+{
+    <div class="alert alert-success">@TempData["Success"]</div>
+}
+@if (TempData["Error"] != null)
+{
+    <div class="alert alert-danger">@TempData["Error"]</div>
+}
+<table class="table">
+    <thead>
+        <tr><th>Название</th><th>Дата и время</th><th>Тренер</th><th>Зал</th><th>Свободно мест</th><th></th></tr>
+    </thead>
+    <tbody>
+        @foreach (var t in Model)
+        {
+            <tr>
+                <td>@t.Name</td>
+                <td>@t.DateTime.ToString("g")</td>
+                <td>@t.TrainerFullName</td>
+                <td>@t.GymHallName</td>
+                <td>@t.AvailableSlots / @t.MaxParticipants</td>
+                <td>
+                    @if (!t.IsRegistered && t.AvailableSlots > 0)
+                    {
+                        <form asp-action="RegisterForGroup" method="post">
+                            <input type="hidden" name="trainingId" value="@t.Id" />
+                            <button type="submit" class="btn btn-primary">Записаться</button>
+                        </form>
+                    }
+                    else if (t.IsRegistered)
+                    {
+                        <span class="text-success">Вы записаны</span>
+                    }
+                    else
+                    {
+                        <span class="text-danger">Мест нет</span>
+                    }
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>
+<a asp-action="RequestIndividual" class="btn btn-secondary">Запрос индивидуальной тренировки</a>

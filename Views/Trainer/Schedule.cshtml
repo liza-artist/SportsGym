@@ -1,0 +1,58 @@
+﻿@using SportsGym.ViewModels
+@model TrainerScheduleViewModel
+@{
+    ViewData["Title"] = "Моё расписание";
+}
+<h2>Расписание тренера @Model.TrainerName</h2>
+
+<h3>Групповые тренировки</h3>
+@if (!Model.GroupTrainings.Any())
+{
+    <p>Нет предстоящих групповых тренировок.</p>
+}
+else
+{
+    <table class="table table-bordered">
+        <thead>
+            <tr><th>Название</th><th>Дата и время</th><th>Зал</th><th>Длительность</th><th>Макс. участников</th></tr>
+        </thead>
+        <tbody>
+            @foreach (var gt in Model.GroupTrainings)
+            {
+                <tr>
+                    <td>@gt.Name</td>
+                    <td>@gt.DateTime.ToString("g")</td>
+                    <td>@gt.GymHall?.Name</td>
+                    <td>@gt.DurationMinutes мин.</td>
+                    <td>@gt.MaxParticipants</td>
+                </tr>
+            }
+        </tbody>
+    </table>
+}
+
+<h3>Индивидуальные тренировки</h3>
+@if (!Model.IndividualTrainings.Any())
+{
+    <p>Нет предстоящих индивидуальных тренировок.</p>
+}
+else
+{
+    <table class="table table-bordered">
+        <thead>
+            <tr><th>Клиент</th><th>Дата и время</th><th>Длительность</th><th>Статус</th></tr>
+        </thead>
+        <tbody>
+            @foreach (var it in Model.IndividualTrainings)
+            {
+                <tr>
+                    <td>@it.Client?.User.FullName</td>
+                    <td>@it.DateTime.ToString("g")</td>
+                    <td>@it.DurationMinutes мин.</td>
+                    <td>@(it.IsConfirmed ? "Подтверждена" : "Ожидает")</td>
+                </tr>
+            }
+        </tbody>
+    </table>
+}
+<a asp-action="Dashboard" class="btn btn-secondary">Назад</a>

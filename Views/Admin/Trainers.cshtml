@@ -1,0 +1,32 @@
+﻿@using SportsGym.Models
+@model List<Trainer>
+@{
+    ViewData["Title"] = "Управление тренерами";
+}
+<h2>Тренеры</h2>
+<p><a asp-action="CreateTrainer" class="btn btn-primary">Добавить тренера</a></p>
+<table class="table table-bordered">
+    <thead>
+        <tr><th>ФИО</th><th>Email</th><th>Телефон</th><th>Статус</th><th>Специализация</th><th>График</th><th></th></tr>
+    </thead>
+    <tbody>
+        @foreach (var t in Model)
+        {
+            <tr>
+                <td>@t.User.FullName</td>
+                <td>@t.User.Email</td>
+                <td>@t.User.PhoneNumber</td>
+                <td>@t.Status</td>
+                <td>@t.Specialization</td>
+                <td>@t.WorkSchedule</td>
+                <td>
+                    <a asp-action="EditTrainer" asp-route-id="@t.Id" class="btn btn-sm btn-warning">Ред.</a>
+                    <form asp-action="DeleteTrainer" method="post" style="display:inline">
+                        <input type="hidden" name="id" value="@t.Id" />
+                        <button type="submit" class="btn btn-sm btn-danger" onclick="return confirm('Удалить тренера?')">Уд.</button>
+                    </form>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

@@ -1,0 +1,60 @@
+﻿@using SportsGym.Models
+@model Trainer
+@{
+    ViewData["Title"] = "Панель тренера";
+}
+<h2>Добро пожаловать, @Model.User.FullName</h2>
+<p><a asp-controller="Profile" asp-action="EditTrainer" class="btn btn-outline-primary">Редактировать мой профиль</a></p>
+<p>Статус: @Model.Status | Специализация: @Model.Specialization</p>
+
+<h3>Индивидуальные тренировки (заявки)</h3>
+@if (!Model.IndividualTrainings.Any())
+{
+    <p>Нет заявок.</p>
+}
+else
+{
+    <table class="table">
+        <tr><th>Клиент</th><th>Дата и время</th><th>Длительность</th><th>Статус</th><th>Действия</th></tr>
+        @foreach (var ind in Model.IndividualTrainings.Where(i => !i.IsConfirmed))
+        {
+            <tr>
+                <td>@ind.Client.User.FullName</td>
+                <td>@ind.DateTime.ToString("g")</td>
+                <td>@ind.DurationMinutes мин.</td>
+                <td>Ожидает</td>
+                <td>
+                    <form asp-action="ConfirmIndividual" method="post" style="display:inline">
+                        <input type="hidden" name="id" value="@ind.Id" />
+                        <button type="submit" class="btn btn-success btn-sm">Подтвердить</button>
+                    </form>
+                    <form asp-action="CancelIndividual" method="post" style="display:inline">
+                        <input type="hidden" name="id" value="@ind.Id" />
+                        <button type="submit" class="btn btn-danger btn-sm">Отклонить</button>
+                    </form>
+                </td>
+            </tr>
+        }
+    </table>
+}
+
+<h3>Групповые тренировки (проводимые вами)</h3>
+@if (!Model.GroupTrainings.Any())
+{
+    <p>Вы не ведёте групповых тренировок.</p>
+}
+else
+{
+    <table class="table">
+        <tr><th>Название</th><th>Дата и время</th><th>Зал</th><th>Записано</th></tr>
+        @foreach (var group in Model.GroupTrainings)
+        {
+            <tr>
+                <td>@group.Name</td>
+                <td>@group.DateTime.ToString("g")</td>
+                <td>@group.GymHall?.Name</td>
+                <td>@group.Registrations.Count / @group.MaxParticipants</td>
+            </tr>
+        }
+    </table>
+}

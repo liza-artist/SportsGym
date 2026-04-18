@@ -1,0 +1,27 @@
+﻿@using SportsGym.Models
+@model List<IndividualTraining>
+@{
+    ViewData["Title"] = "Индивидуальные тренировки (заявки)";
+}
+<h2>Индивидуальные тренировки</h2>
+<table class="table">
+    <thead><tr><th>Клиент</th><th>Тренер</th><th>Дата/время</th><th>Длительность</th><th>Подтверждена</th><th></th></tr></thead>
+    <tbody>
+        @foreach (var it in Model)
+        {
+            <tr>
+                <td>@it.Client?.User.FullName</td>
+                <td>@it.Trainer?.User.FullName</td>
+                <td>@it.DateTime.ToString("g")</td>
+                <td>@it.DurationMinutes мин.</td>
+                <td>@(it.IsConfirmed ? "Да" : "Нет")</td>
+                <td>
+                    <form asp-action="DeleteIndividualTraining" method="post">
+                        <input type="hidden" name="id" value="@it.Id" />
+                        <button type="submit" class="btn btn-sm btn-danger" onclick="return confirm('Удалить заявку?')">Удалить</button>
+                    </form>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

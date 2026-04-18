@@ -1,0 +1,10 @@
+﻿@{
+    ViewData["Title"] = "Добро пожаловать в спортзал";
+}
+<h1>Спортивный зал "Фитнес-Хаус"</h1>
+<p>Выберите роль для входа или зарегистрируйтесь.</p>
+<p><a href="/Identity/Account/Login">Вход</a> | <a href="/Identity/Account/Register">Регистрация</a></p>
+@if (User.Identity.IsAuthenticated)
+{
+    <p>Здравствуйте, @User.Identity.Name!</p>
+}

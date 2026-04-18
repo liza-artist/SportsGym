@@ -1,0 +1,28 @@
+﻿@using SportsGym.Models
+@model List<Client>
+@{
+    ViewData["Title"] = "Управление клиентами";
+}
+<h2>Клиенты</h2>
+<table class="table table-bordered">
+    <thead><tr><th>ФИО</th><th>Email</th><th>Телефон</th><th>Дата рождения</th><th>Пол</th><th></th></tr></thead>
+    <tbody>
+        @foreach (var c in Model)
+        {
+            <tr>
+                <td>@c.User.FullName</td>
+                <td>@c.User.Email</td>
+                <td>@c.User.PhoneNumber</td>
+                <td>@c.User.DateOfBirth.ToShortDateString()</td>
+                <td>@c.User.Gender</td>
+                <td>
+                    <a asp-action="EditClient" asp-route-id="@c.Id" class="btn btn-sm btn-warning">Ред.</a>
+                    <form asp-action="DeleteClient" method="post" style="display:inline">
+                        <input type="hidden" name="id" value="@c.Id" />
+                        <button type="submit" class="btn btn-sm btn-danger" onclick="return confirm('Удалить клиента?')">Уд.</button>
+                    </form>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

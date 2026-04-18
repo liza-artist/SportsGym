@@ -1,0 +1,53 @@
+﻿@using SportsGym.ViewModels
+@model MyTrainingsViewModel
+@{
+    ViewData["Title"] = "Мои тренировки";
+}
+<h2>Мои тренировки</h2>
+<p><a asp-controller="Profile" asp-action="EditClient" class="btn btn-outline-primary">Редактировать мой профиль</a></p>
+<h3>Индивидуальные тренировки</h3>
+@if (!Model.IndividualTrainings.Any())
+{
+    <p>Нет индивидуальных тренировок.</p>
+}
+else
+{
+    <table class="table">
+        <tr><th>Дата и время</th><th>Тренер</th><th>Статус</th><th></th></tr>
+        @foreach (var ind in Model.IndividualTrainings)
+        {
+            <tr>
+                <td>@ind.DateTime.ToString("g")</td>
+                <td>@ind.Trainer.User.FullName</td>
+                <td>@(ind.IsConfirmed ? "Подтверждена" : "Ожидает подтверждения")</td>
+                <td></td>
+            </tr>
+        }
+    </table>
+}
+<h3>Групповые тренировки (записи)</h3>
+@if (!Model.GroupRegistrations.Any())
+{
+    <p>Вы не записаны ни на одну групповую тренировку.</p>
+}
+else
+{
+    <table class="table">
+        <tr><th>Название</th><th>Дата и время</th><th>Тренер</th><th>Зал</th><th></th></tr>
+        @foreach (var reg in Model.GroupRegistrations)
+        {
+            <tr>
+                <td>@reg.GroupTraining.Name</td>
+                <td>@reg.GroupTraining.DateTime.ToString("g")</td>
+                <td>@reg.GroupTraining.Trainer.User.FullName</td>
+                <td>@reg.GroupTraining.GymHall.Name</td>
+                <td>
+                    <form asp-action="CancelGroupRegistration" method="post">
+                        <input type="hidden" name="registrationId" value="@reg.Id" />
+                        <button type="submit" class="btn btn-danger btn-sm">Отменить</button>
+                    </form>
+                </td>
+            </tr>
+        }
+    </table>
+}

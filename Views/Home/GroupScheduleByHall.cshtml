@@ -1,0 +1,55 @@
+﻿@using SportsGym.Models
+@model List<GroupTraining>
+@{
+    ViewData["Title"] = "Расписание групповых тренировок по залам";
+    var halls = ViewBag.Halls as List<GymHall>;
+    var selectedHallId = ViewBag.SelectedHallId;
+    var startDate = (DateTime)ViewBag.StartDate;
+}
+<h2>Расписание групповых тренировок</h2>
+
+<form method="get" class="row g-3 mb-3">
+    <div class="col-auto">
+        <label>Зал:</label>
+        <select name="hallId" class="form-select">
+            <option value="">Все залы</option>
+            @foreach (var hall in halls)
+            {
+                <option value="@hall.Id" selected="@(selectedHallId == hall.Id)">@hall.Name</option>
+            }
+        </select>
+    </div>
+    <div class="col-auto">
+        <label>Дата от:</label>
+        <input type="date" name="startDate" value="@startDate.ToString("yyyy-MM-dd")" class="form-control" />
+    </div>
+    <div class="col-auto align-self-end">
+        <button type="submit" class="btn btn-primary">Фильтровать</button>
+    </div>
+</form>
+
+@if (!Model.Any())
+{
+    <p>Нет тренировок по выбранным критериям.</p>
+}
+else
+{
+    <table class="table table-bordered">
+        <thead>
+            <tr><th>Название</th><th>Дата и время</th><th>Тренер</th><th>Зал</th><th>Длительность</th><th>Макс. участников</th></tr>
+        </thead>
+        <tbody>
+            @foreach (var t in Model)
+            {
+                <tr>
+                    <td>@t.Name</td>
+                    <td>@t.DateTime.ToString("g")</td>
+                    <td>@t.Trainer?.User.FullName</td>
+                    <td>@t.GymHall?.Name</td>
+                    <td>@t.DurationMinutes мин.</td>
+                    <td>@t.MaxParticipants</td>
+                </tr>
+            }
+        </tbody>
+    </table>
+}

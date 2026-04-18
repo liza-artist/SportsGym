@@ -1,0 +1,1260 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\VivoPro15\\Desktop\\bv411\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\SportsGym\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5D1128B9-17CA-4BD1-84EF-B9260FB7D029}|SportsGym.csproj|c:\\users\\vivopro15\\desktop\\bv411\\\u043D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\sportsgym\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5D1128B9-17CA-4BD1-84EF-B9260FB7D029}|SportsGym.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D1128B9-17CA-4BD1-84EF-B9260FB7D029}|SportsGym.csproj|c:\\users\\vivopro15\\desktop\\bv411\\\u043D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\sportsgym\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{5D1128B9-17CA-4BD1-84EF-B9260FB7D029}|SportsGym.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D1128B9-17CA-4BD1-84EF-B9260FB7D029}|SportsGym.csproj|c:\\users\\vivopro15\\desktop\\bv411\\\u043D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\sportsgym\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5D1128B9-17CA-4BD1-84EF-B9260FB7D029}|SportsGym.csproj|solutionrelative:views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D1128B9-17CA-4BD1-84EF-B9260FB7D029}|SportsGym.csproj|c:\\users\\vivopro15\\desktop\\bv411\\\u043D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\sportsgym\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5D1128B9-17CA-4BD1-84EF-B9260FB7D029}|SportsGym.csproj|solutionrelative:views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D1128B9-17CA-4BD1-84EF-B9260FB7D029}|SportsGym.csproj|c:\\users\\vivopro15\\desktop\\bv411\\\u043D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\sportsgym\\views\\training\\requestindividual.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5D1128B9-17CA-4BD1-84EF-B9260FB7D029}|SportsGym.csproj|solutionrelative:views\\training\\requestindividual.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D1128B9-17CA-4BD1-84EF-B9260FB7D029}|SportsGym.csproj|c:\\users\\vivopro15\\desktop\\bv411\\\u043D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\sportsgym\\views\\training\\mytrainings.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5D1128B9-17CA-4BD1-84EF-B9260FB7D029}|SportsGym.csproj|solutionrelative:views\\training\\mytrainings.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D1128B9-17CA-4BD1-84EF-B9260FB7D029}|SportsGym.csproj|c:\\users\\vivopro15\\desktop\\bv411\\\u043D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\sportsgym\\views\\training\\groupschedule.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5D1128B9-17CA-4BD1-84EF-B9260FB7D029}|SportsGym.csproj|solutionrelative:views\\training\\groupschedule.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D1128B9-17CA-4BD1-84EF-B9260FB7D029}|SportsGym.csproj|c:\\users\\vivopro15\\desktop\\bv411\\\u043D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\sportsgym\\views\\training\\getavailableslots.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5D1128B9-17CA-4BD1-84EF-B9260FB7D029}|SportsGym.csproj|solutionrelative:views\\training\\getavailableslots.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D1128B9-17CA-4BD1-84EF-B9260FB7D029}|SportsGym.csproj|c:\\users\\vivopro15\\desktop\\bv411\\\u043D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\sportsgym\\views\\training\\booktrainer.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5D1128B9-17CA-4BD1-84EF-B9260FB7D029}|SportsGym.csproj|solutionrelative:views\\training\\booktrainer.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D1128B9-17CA-4BD1-84EF-B9260FB7D029}|SportsGym.csproj|c:\\users\\vivopro15\\desktop\\bv411\\\u043D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\sportsgym\\views\\trainer\\schedule.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5D1128B9-17CA-4BD1-84EF-B9260FB7D029}|SportsGym.csproj|solutionrelative:views\\trainer\\schedule.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D1128B9-17CA-4BD1-84EF-B9260FB7D029}|SportsGym.csproj|c:\\users\\vivopro15\\desktop\\bv411\\\u043D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\sportsgym\\views\\trainer\\dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5D1128B9-17CA-4BD1-84EF-B9260FB7D029}|SportsGym.csproj|solutionrelative:views\\trainer\\dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D1128B9-17CA-4BD1-84EF-B9260FB7D029}|SportsGym.csproj|c:\\users\\vivopro15\\desktop\\bv411\\\u043D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\sportsgym\\views\\shared\\_loginpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5D1128B9-17CA-4BD1-84EF-B9260FB7D029}|SportsGym.csproj|solutionrelative:views\\shared\\_loginpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D1128B9-17CA-4BD1-84EF-B9260FB7D029}|SportsGym.csproj|c:\\users\\vivopro15\\desktop\\bv411\\\u043D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\sportsgym\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5D1128B9-17CA-4BD1-84EF-B9260FB7D029}|SportsGym.csproj|solutionrelative:views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D1128B9-17CA-4BD1-84EF-B9260FB7D029}|SportsGym.csproj|c:\\users\\vivopro15\\desktop\\bv411\\\u043D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\sportsgym\\views\\schedule\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5D1128B9-17CA-4BD1-84EF-B9260FB7D029}|SportsGym.csproj|solutionrelative:views\\schedule\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D1128B9-17CA-4BD1-84EF-B9260FB7D029}|SportsGym.csproj|c:\\users\\vivopro15\\desktop\\bv411\\\u043D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\sportsgym\\views\\schedule\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5D1128B9-17CA-4BD1-84EF-B9260FB7D029}|SportsGym.csproj|solutionrelative:views\\schedule\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D1128B9-17CA-4BD1-84EF-B9260FB7D029}|SportsGym.csproj|c:\\users\\vivopro15\\desktop\\bv411\\\u043D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\sportsgym\\views\\schedule\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5D1128B9-17CA-4BD1-84EF-B9260FB7D029}|SportsGym.csproj|solutionrelative:views\\schedule\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D1128B9-17CA-4BD1-84EF-B9260FB7D029}|SportsGym.csproj|c:\\users\\vivopro15\\desktop\\bv411\\\u043D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\sportsgym\\views\\profile\\edittrainer.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5D1128B9-17CA-4BD1-84EF-B9260FB7D029}|SportsGym.csproj|solutionrelative:views\\profile\\edittrainer.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D1128B9-17CA-4BD1-84EF-B9260FB7D029}|SportsGym.csproj|c:\\users\\vivopro15\\desktop\\bv411\\\u043D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\sportsgym\\views\\profile\\editclient.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5D1128B9-17CA-4BD1-84EF-B9260FB7D029}|SportsGym.csproj|solutionrelative:views\\profile\\editclient.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D1128B9-17CA-4BD1-84EF-B9260FB7D029}|SportsGym.csproj|c:\\users\\vivopro15\\desktop\\bv411\\\u043D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\sportsgym\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5D1128B9-17CA-4BD1-84EF-B9260FB7D029}|SportsGym.csproj|solutionrelative:views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D1128B9-17CA-4BD1-84EF-B9260FB7D029}|SportsGym.csproj|c:\\users\\vivopro15\\desktop\\bv411\\\u043D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\sportsgym\\views\\home\\groupschedulebyhall.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5D1128B9-17CA-4BD1-84EF-B9260FB7D029}|SportsGym.csproj|solutionrelative:views\\home\\groupschedulebyhall.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D1128B9-17CA-4BD1-84EF-B9260FB7D029}|SportsGym.csproj|c:\\users\\vivopro15\\desktop\\bv411\\\u043D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\sportsgym\\views\\admin\\trainers.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5D1128B9-17CA-4BD1-84EF-B9260FB7D029}|SportsGym.csproj|solutionrelative:views\\admin\\trainers.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D1128B9-17CA-4BD1-84EF-B9260FB7D029}|SportsGym.csproj|c:\\users\\vivopro15\\desktop\\bv411\\\u043D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\sportsgym\\views\\admin\\schedule.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5D1128B9-17CA-4BD1-84EF-B9260FB7D029}|SportsGym.csproj|solutionrelative:views\\admin\\schedule.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D1128B9-17CA-4BD1-84EF-B9260FB7D029}|SportsGym.csproj|c:\\users\\vivopro15\\desktop\\bv411\\\u043D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\sportsgym\\views\\admin\\individualtrainings.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5D1128B9-17CA-4BD1-84EF-B9260FB7D029}|SportsGym.csproj|solutionrelative:views\\admin\\individualtrainings.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D1128B9-17CA-4BD1-84EF-B9260FB7D029}|SportsGym.csproj|c:\\users\\vivopro15\\desktop\\bv411\\\u043D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\sportsgym\\views\\admin\\halls.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5D1128B9-17CA-4BD1-84EF-B9260FB7D029}|SportsGym.csproj|solutionrelative:views\\admin\\halls.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D1128B9-17CA-4BD1-84EF-B9260FB7D029}|SportsGym.csproj|c:\\users\\vivopro15\\desktop\\bv411\\\u043D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\sportsgym\\views\\admin\\edittrainer.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5D1128B9-17CA-4BD1-84EF-B9260FB7D029}|SportsGym.csproj|solutionrelative:views\\admin\\edittrainer.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D1128B9-17CA-4BD1-84EF-B9260FB7D029}|SportsGym.csproj|c:\\users\\vivopro15\\desktop\\bv411\\\u043D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\sportsgym\\views\\admin\\edithall.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5D1128B9-17CA-4BD1-84EF-B9260FB7D029}|SportsGym.csproj|solutionrelative:views\\admin\\edithall.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D1128B9-17CA-4BD1-84EF-B9260FB7D029}|SportsGym.csproj|c:\\users\\vivopro15\\desktop\\bv411\\\u043D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\sportsgym\\views\\admin\\editgrouptraining.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5D1128B9-17CA-4BD1-84EF-B9260FB7D029}|SportsGym.csproj|solutionrelative:views\\admin\\editgrouptraining.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D1128B9-17CA-4BD1-84EF-B9260FB7D029}|SportsGym.csproj|c:\\users\\vivopro15\\desktop\\bv411\\\u043D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\sportsgym\\views\\admin\\editclient.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5D1128B9-17CA-4BD1-84EF-B9260FB7D029}|SportsGym.csproj|solutionrelative:views\\admin\\editclient.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D1128B9-17CA-4BD1-84EF-B9260FB7D029}|SportsGym.csproj|c:\\users\\vivopro15\\desktop\\bv411\\\u043D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\sportsgym\\views\\admin\\createtrainer.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5D1128B9-17CA-4BD1-84EF-B9260FB7D029}|SportsGym.csproj|solutionrelative:views\\admin\\createtrainer.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D1128B9-17CA-4BD1-84EF-B9260FB7D029}|SportsGym.csproj|c:\\users\\vivopro15\\desktop\\bv411\\\u043D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\sportsgym\\views\\admin\\creategrouptraining.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5D1128B9-17CA-4BD1-84EF-B9260FB7D029}|SportsGym.csproj|solutionrelative:views\\admin\\creategrouptraining.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D1128B9-17CA-4BD1-84EF-B9260FB7D029}|SportsGym.csproj|c:\\users\\vivopro15\\desktop\\bv411\\\u043D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\sportsgym\\views\\admin\\clients.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5D1128B9-17CA-4BD1-84EF-B9260FB7D029}|SportsGym.csproj|solutionrelative:views\\admin\\clients.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D1128B9-17CA-4BD1-84EF-B9260FB7D029}|SportsGym.csproj|c:\\users\\vivopro15\\desktop\\bv411\\\u043D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\sportsgym\\viewmodels\\trainerscheduleviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5D1128B9-17CA-4BD1-84EF-B9260FB7D029}|SportsGym.csproj|solutionrelative:viewmodels\\trainerscheduleviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D1128B9-17CA-4BD1-84EF-B9260FB7D029}|SportsGym.csproj|c:\\users\\vivopro15\\desktop\\bv411\\\u043D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\sportsgym\\viewmodels\\mytrainingsviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5D1128B9-17CA-4BD1-84EF-B9260FB7D029}|SportsGym.csproj|solutionrelative:viewmodels\\mytrainingsviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D1128B9-17CA-4BD1-84EF-B9260FB7D029}|SportsGym.csproj|c:\\users\\vivopro15\\desktop\\bv411\\\u043D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\sportsgym\\viewmodels\\groupscheduleviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5D1128B9-17CA-4BD1-84EF-B9260FB7D029}|SportsGym.csproj|solutionrelative:viewmodels\\groupscheduleviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D1128B9-17CA-4BD1-84EF-B9260FB7D029}|SportsGym.csproj|c:\\users\\vivopro15\\desktop\\bv411\\\u043D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\sportsgym\\viewmodels\\edittrainerprofileviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5D1128B9-17CA-4BD1-84EF-B9260FB7D029}|SportsGym.csproj|solutionrelative:viewmodels\\edittrainerprofileviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D1128B9-17CA-4BD1-84EF-B9260FB7D029}|SportsGym.csproj|c:\\users\\vivopro15\\desktop\\bv411\\\u043D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\sportsgym\\viewmodels\\editclientprofileviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5D1128B9-17CA-4BD1-84EF-B9260FB7D029}|SportsGym.csproj|solutionrelative:viewmodels\\editclientprofileviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D1128B9-17CA-4BD1-84EF-B9260FB7D029}|SportsGym.csproj|c:\\users\\vivopro15\\desktop\\bv411\\\u043D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\sportsgym\\viewmodels\\createtrainerviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5D1128B9-17CA-4BD1-84EF-B9260FB7D029}|SportsGym.csproj|solutionrelative:viewmodels\\createtrainerviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D1128B9-17CA-4BD1-84EF-B9260FB7D029}|SportsGym.csproj|c:\\users\\vivopro15\\desktop\\bv411\\\u043D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\sportsgym\\viewmodels\\availableslotviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5D1128B9-17CA-4BD1-84EF-B9260FB7D029}|SportsGym.csproj|solutionrelative:viewmodels\\availableslotviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D1128B9-17CA-4BD1-84EF-B9260FB7D029}|SportsGym.csproj|c:\\users\\vivopro15\\desktop\\bv411\\\u043D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\sportsgym\\services\\dummyemailsender.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5D1128B9-17CA-4BD1-84EF-B9260FB7D029}|SportsGym.csproj|solutionrelative:services\\dummyemailsender.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D1128B9-17CA-4BD1-84EF-B9260FB7D029}|SportsGym.csproj|c:\\users\\vivopro15\\desktop\\bv411\\\u043D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\sportsgym\\models\\trainer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5D1128B9-17CA-4BD1-84EF-B9260FB7D029}|SportsGym.csproj|solutionrelative:models\\trainer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D1128B9-17CA-4BD1-84EF-B9260FB7D029}|SportsGym.csproj|c:\\users\\vivopro15\\desktop\\bv411\\\u043D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\sportsgym\\models\\individualtraining.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5D1128B9-17CA-4BD1-84EF-B9260FB7D029}|SportsGym.csproj|solutionrelative:models\\individualtraining.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D1128B9-17CA-4BD1-84EF-B9260FB7D029}|SportsGym.csproj|c:\\users\\vivopro15\\desktop\\bv411\\\u043D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\sportsgym\\models\\gymhall.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5D1128B9-17CA-4BD1-84EF-B9260FB7D029}|SportsGym.csproj|solutionrelative:models\\gymhall.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D1128B9-17CA-4BD1-84EF-B9260FB7D029}|SportsGym.csproj|c:\\users\\vivopro15\\desktop\\bv411\\\u043D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\sportsgym\\models\\grouptrainingregistration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5D1128B9-17CA-4BD1-84EF-B9260FB7D029}|SportsGym.csproj|solutionrelative:models\\grouptrainingregistration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D1128B9-17CA-4BD1-84EF-B9260FB7D029}|SportsGym.csproj|c:\\users\\vivopro15\\desktop\\bv411\\\u043D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\sportsgym\\models\\grouptraining.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5D1128B9-17CA-4BD1-84EF-B9260FB7D029}|SportsGym.csproj|solutionrelative:models\\grouptraining.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D1128B9-17CA-4BD1-84EF-B9260FB7D029}|SportsGym.csproj|c:\\users\\vivopro15\\desktop\\bv411\\\u043D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\sportsgym\\models\\client.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5D1128B9-17CA-4BD1-84EF-B9260FB7D029}|SportsGym.csproj|solutionrelative:models\\client.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D1128B9-17CA-4BD1-84EF-B9260FB7D029}|SportsGym.csproj|c:\\users\\vivopro15\\desktop\\bv411\\\u043D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\sportsgym\\models\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5D1128B9-17CA-4BD1-84EF-B9260FB7D029}|SportsGym.csproj|solutionrelative:models\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D1128B9-17CA-4BD1-84EF-B9260FB7D029}|SportsGym.csproj|c:\\users\\vivopro15\\desktop\\bv411\\\u043D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\sportsgym\\models\\adminstaff.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5D1128B9-17CA-4BD1-84EF-B9260FB7D029}|SportsGym.csproj|solutionrelative:models\\adminstaff.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D1128B9-17CA-4BD1-84EF-B9260FB7D029}|SportsGym.csproj|c:\\users\\vivopro15\\desktop\\bv411\\\u043D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\sportsgym\\migrations\\applicationdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5D1128B9-17CA-4BD1-84EF-B9260FB7D029}|SportsGym.csproj|solutionrelative:migrations\\applicationdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D1128B9-17CA-4BD1-84EF-B9260FB7D029}|SportsGym.csproj|c:\\users\\vivopro15\\desktop\\bv411\\\u043D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\sportsgym\\migrations\\20260417141254_addbookingfunctionality.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5D1128B9-17CA-4BD1-84EF-B9260FB7D029}|SportsGym.csproj|solutionrelative:migrations\\20260417141254_addbookingfunctionality.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D1128B9-17CA-4BD1-84EF-B9260FB7D029}|SportsGym.csproj|c:\\users\\vivopro15\\desktop\\bv411\\\u043D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\sportsgym\\migrations\\20260417103729_fixcascadedelete.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5D1128B9-17CA-4BD1-84EF-B9260FB7D029}|SportsGym.csproj|solutionrelative:migrations\\20260417103729_fixcascadedelete.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D1128B9-17CA-4BD1-84EF-B9260FB7D029}|SportsGym.csproj|c:\\users\\vivopro15\\desktop\\bv411\\\u043D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\sportsgym\\migrations\\20260417102716_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5D1128B9-17CA-4BD1-84EF-B9260FB7D029}|SportsGym.csproj|solutionrelative:migrations\\20260417102716_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D1128B9-17CA-4BD1-84EF-B9260FB7D029}|SportsGym.csproj|c:\\users\\vivopro15\\desktop\\bv411\\\u043D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\sportsgym\\data\\dbinitializer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5D1128B9-17CA-4BD1-84EF-B9260FB7D029}|SportsGym.csproj|solutionrelative:data\\dbinitializer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D1128B9-17CA-4BD1-84EF-B9260FB7D029}|SportsGym.csproj|c:\\users\\vivopro15\\desktop\\bv411\\\u043D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\sportsgym\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5D1128B9-17CA-4BD1-84EF-B9260FB7D029}|SportsGym.csproj|solutionrelative:data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D1128B9-17CA-4BD1-84EF-B9260FB7D029}|SportsGym.csproj|c:\\users\\vivopro15\\desktop\\bv411\\\u043D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\sportsgym\\controllers\\trainingcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5D1128B9-17CA-4BD1-84EF-B9260FB7D029}|SportsGym.csproj|solutionrelative:controllers\\trainingcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D1128B9-17CA-4BD1-84EF-B9260FB7D029}|SportsGym.csproj|c:\\users\\vivopro15\\desktop\\bv411\\\u043D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\sportsgym\\controllers\\trainercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5D1128B9-17CA-4BD1-84EF-B9260FB7D029}|SportsGym.csproj|solutionrelative:controllers\\trainercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D1128B9-17CA-4BD1-84EF-B9260FB7D029}|SportsGym.csproj|c:\\users\\vivopro15\\desktop\\bv411\\\u043D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\sportsgym\\controllers\\schedulecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5D1128B9-17CA-4BD1-84EF-B9260FB7D029}|SportsGym.csproj|solutionrelative:controllers\\schedulecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D1128B9-17CA-4BD1-84EF-B9260FB7D029}|SportsGym.csproj|c:\\users\\vivopro15\\desktop\\bv411\\\u043D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\sportsgym\\controllers\\profilecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5D1128B9-17CA-4BD1-84EF-B9260FB7D029}|SportsGym.csproj|solutionrelative:controllers\\profilecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D1128B9-17CA-4BD1-84EF-B9260FB7D029}|SportsGym.csproj|c:\\users\\vivopro15\\desktop\\bv411\\\u043D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\sportsgym\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5D1128B9-17CA-4BD1-84EF-B9260FB7D029}|SportsGym.csproj|solutionrelative:controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D1128B9-17CA-4BD1-84EF-B9260FB7D029}|SportsGym.csproj|c:\\users\\vivopro15\\desktop\\bv411\\\u043D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\sportsgym\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5D1128B9-17CA-4BD1-84EF-B9260FB7D029}|SportsGym.csproj|solutionrelative:controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D1128B9-17CA-4BD1-84EF-B9260FB7D029}|SportsGym.csproj|c:\\users\\vivopro15\\desktop\\bv411\\\u043D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\sportsgym\\areas\\identity\\pages\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5D1128B9-17CA-4BD1-84EF-B9260FB7D029}|SportsGym.csproj|solutionrelative:areas\\identity\\pages\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D1128B9-17CA-4BD1-84EF-B9260FB7D029}|SportsGym.csproj|c:\\users\\vivopro15\\desktop\\bv411\\\u043D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\sportsgym\\areas\\identity\\pages\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5D1128B9-17CA-4BD1-84EF-B9260FB7D029}|SportsGym.csproj|solutionrelative:areas\\identity\\pages\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D1128B9-17CA-4BD1-84EF-B9260FB7D029}|SportsGym.csproj|c:\\users\\vivopro15\\desktop\\bv411\\\u043D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\sportsgym\\areas\\identity\\pages\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5D1128B9-17CA-4BD1-84EF-B9260FB7D029}|SportsGym.csproj|solutionrelative:areas\\identity\\pages\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D1128B9-17CA-4BD1-84EF-B9260FB7D029}|SportsGym.csproj|c:\\users\\vivopro15\\desktop\\bv411\\\u043D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\sportsgym\\areas\\identity\\pages\\account\\register.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5D1128B9-17CA-4BD1-84EF-B9260FB7D029}|SportsGym.csproj|solutionrelative:areas\\identity\\pages\\account\\register.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D1128B9-17CA-4BD1-84EF-B9260FB7D029}|SportsGym.csproj|c:\\users\\vivopro15\\desktop\\bv411\\\u043D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\sportsgym\\areas\\identity\\pages\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5D1128B9-17CA-4BD1-84EF-B9260FB7D029}|SportsGym.csproj|solutionrelative:areas\\identity\\pages\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D1128B9-17CA-4BD1-84EF-B9260FB7D029}|SportsGym.csproj|c:\\users\\vivopro15\\desktop\\bv411\\\u043D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\sportsgym\\areas\\identity\\pages\\account\\logout.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5D1128B9-17CA-4BD1-84EF-B9260FB7D029}|SportsGym.csproj|solutionrelative:areas\\identity\\pages\\account\\logout.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D1128B9-17CA-4BD1-84EF-B9260FB7D029}|SportsGym.csproj|c:\\users\\vivopro15\\desktop\\bv411\\\u043D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\sportsgym\\areas\\identity\\pages\\account\\logout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5D1128B9-17CA-4BD1-84EF-B9260FB7D029}|SportsGym.csproj|solutionrelative:areas\\identity\\pages\\account\\logout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D1128B9-17CA-4BD1-84EF-B9260FB7D029}|SportsGym.csproj|c:\\users\\vivopro15\\desktop\\bv411\\\u043D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\sportsgym\\areas\\identity\\pages\\account\\login.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5D1128B9-17CA-4BD1-84EF-B9260FB7D029}|SportsGym.csproj|solutionrelative:areas\\identity\\pages\\account\\login.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D1128B9-17CA-4BD1-84EF-B9260FB7D029}|SportsGym.csproj|c:\\users\\vivopro15\\desktop\\bv411\\\u043D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\sportsgym\\areas\\identity\\pages\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5D1128B9-17CA-4BD1-84EF-B9260FB7D029}|SportsGym.csproj|solutionrelative:areas\\identity\\pages\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D1128B9-17CA-4BD1-84EF-B9260FB7D029}|SportsGym.csproj|c:\\users\\vivopro15\\desktop\\bv411\\\u043D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\sportsgym\\areas\\identity\\pages\\account\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5D1128B9-17CA-4BD1-84EF-B9260FB7D029}|SportsGym.csproj|solutionrelative:areas\\identity\\pages\\account\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D1128B9-17CA-4BD1-84EF-B9260FB7D029}|SportsGym.csproj|c:\\users\\vivopro15\\desktop\\bv411\\\u043D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\sportsgym\\sportsgym.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{5D1128B9-17CA-4BD1-84EF-B9260FB7D029}|SportsGym.csproj|solutionrelative:sportsgym.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\VivoPro15\\Desktop\\bv411\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\SportsGym\\obj\\Debug\\net8.0\\SportsGym.AssemblyInfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:obj\\Debug\\net8.0\\SportsGym.AssemblyInfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D1128B9-17CA-4BD1-84EF-B9260FB7D029}|SportsGym.csproj|c:\\users\\vivopro15\\desktop\\bv411\\\u043D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\sportsgym\\scaffoldingreadme.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{5D1128B9-17CA-4BD1-84EF-B9260FB7D029}|SportsGym.csproj|solutionrelative:scaffoldingreadme.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D1128B9-17CA-4BD1-84EF-B9260FB7D029}|SportsGym.csproj|c:\\users\\vivopro15\\desktop\\bv411\\\u043D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\sportsgym\\sportsgym.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{5D1128B9-17CA-4BD1-84EF-B9260FB7D029}|SportsGym.csproj|solutionrelative:sportsgym.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "C:\\Users\\VivoPro15\\Desktop\\bv411\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\SportsGym\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "Views\\_ViewStart.cshtml",
+              "ToolTip": "C:\\Users\\VivoPro15\\Desktop\\bv411\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\SportsGym\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-18T10:53:08.896Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\VivoPro15\\Desktop\\bv411\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\SportsGym\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "Views\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\VivoPro15\\Desktop\\bv411\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\SportsGym\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-18T10:53:07.204Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "GroupSchedule.cshtml",
+              "DocumentMoniker": "C:\\Users\\VivoPro15\\Desktop\\bv411\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\SportsGym\\Views\\Training\\GroupSchedule.cshtml",
+              "RelativeDocumentMoniker": "Views\\Training\\GroupSchedule.cshtml",
+              "ToolTip": "C:\\Users\\VivoPro15\\Desktop\\bv411\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\SportsGym\\Views\\Training\\GroupSchedule.cshtml",
+              "RelativeToolTip": "Views\\Training\\GroupSchedule.cshtml",
+              "ViewState": "AgIAACQAAAAAAAAAAAAAAAEAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-17T09:50:25.044Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\VivoPro15\\Desktop\\bv411\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\SportsGym\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\VivoPro15\\Desktop\\bv411\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\SportsGym\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-17T10:20:33.264Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\VivoPro15\\Desktop\\bv411\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\SportsGym\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\VivoPro15\\Desktop\\bv411\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\SportsGym\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAE0AAAAAAAAAAAAAAE0AAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T09:44:47.668Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "GetAvailableSlots.cshtml",
+              "DocumentMoniker": "C:\\Users\\VivoPro15\\Desktop\\bv411\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\SportsGym\\Views\\Training\\GetAvailableSlots.cshtml",
+              "RelativeDocumentMoniker": "Views\\Training\\GetAvailableSlots.cshtml",
+              "ToolTip": "C:\\Users\\VivoPro15\\Desktop\\bv411\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\SportsGym\\Views\\Training\\GetAvailableSlots.cshtml",
+              "RelativeToolTip": "Views\\Training\\GetAvailableSlots.cshtml",
+              "ViewState": "AgIAACoAAAAAAAAAAAAAAAUAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-17T14:10:22.776Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "MyTrainings.cshtml",
+              "DocumentMoniker": "C:\\Users\\VivoPro15\\Desktop\\bv411\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\SportsGym\\Views\\Training\\MyTrainings.cshtml",
+              "RelativeDocumentMoniker": "Views\\Training\\MyTrainings.cshtml",
+              "ToolTip": "C:\\Users\\VivoPro15\\Desktop\\bv411\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\SportsGym\\Views\\Training\\MyTrainings.cshtml",
+              "RelativeToolTip": "Views\\Training\\MyTrainings.cshtml",
+              "ViewState": "AgIAADMAAAAAAAAAAAAAAAYAAAB4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-17T09:50:42.836Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "RequestIndividual.cshtml",
+              "DocumentMoniker": "C:\\Users\\VivoPro15\\Desktop\\bv411\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\SportsGym\\Views\\Training\\RequestIndividual.cshtml",
+              "RelativeDocumentMoniker": "Views\\Training\\RequestIndividual.cshtml",
+              "ToolTip": "C:\\Users\\VivoPro15\\Desktop\\bv411\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\SportsGym\\Views\\Training\\RequestIndividual.cshtml",
+              "RelativeToolTip": "Views\\Training\\RequestIndividual.cshtml",
+              "ViewState": "AgIAABoAAAAAAAAAAAAAAAQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-17T09:50:57.234Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "BookTrainer.cshtml",
+              "DocumentMoniker": "C:\\Users\\VivoPro15\\Desktop\\bv411\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\SportsGym\\Views\\Training\\BookTrainer.cshtml",
+              "RelativeDocumentMoniker": "Views\\Training\\BookTrainer.cshtml",
+              "ToolTip": "C:\\Users\\VivoPro15\\Desktop\\bv411\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\SportsGym\\Views\\Training\\BookTrainer.cshtml",
+              "RelativeToolTip": "Views\\Training\\BookTrainer.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-17T14:09:57.271Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Schedule.cshtml",
+              "DocumentMoniker": "C:\\Users\\VivoPro15\\Desktop\\bv411\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\SportsGym\\Views\\Trainer\\Schedule.cshtml",
+              "RelativeDocumentMoniker": "Views\\Trainer\\Schedule.cshtml",
+              "ToolTip": "C:\\Users\\VivoPro15\\Desktop\\bv411\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\SportsGym\\Views\\Trainer\\Schedule.cshtml",
+              "RelativeToolTip": "Views\\Trainer\\Schedule.cshtml",
+              "ViewState": "AgIAADYAAAAAAAAAAAAAAAEAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-17T13:57:38.616Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Dashboard.cshtml",
+              "DocumentMoniker": "C:\\Users\\VivoPro15\\Desktop\\bv411\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\SportsGym\\Views\\Trainer\\Dashboard.cshtml",
+              "RelativeDocumentMoniker": "Views\\Trainer\\Dashboard.cshtml",
+              "ToolTip": "C:\\Users\\VivoPro15\\Desktop\\bv411\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\SportsGym\\Views\\Trainer\\Dashboard.cshtml",
+              "RelativeToolTip": "Views\\Trainer\\Dashboard.cshtml",
+              "ViewState": "AgIAADkAAAAAAAAAAAAAAAYAAAB5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-17T09:51:09.82Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "_LoginPartial.cshtml",
+              "DocumentMoniker": "C:\\Users\\VivoPro15\\Desktop\\bv411\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\SportsGym\\Views\\Shared\\_LoginPartial.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_LoginPartial.cshtml",
+              "ToolTip": "C:\\Users\\VivoPro15\\Desktop\\bv411\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\SportsGym\\Views\\Shared\\_LoginPartial.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_LoginPartial.cshtml",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAAAIAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-17T11:59:47.898Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\VivoPro15\\Desktop\\bv411\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\SportsGym\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\VivoPro15\\Desktop\\bv411\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\SportsGym\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAADwAAAAAAAAAAAAAADIAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-17T09:54:00.877Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\VivoPro15\\Desktop\\bv411\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\SportsGym\\Views\\Schedule\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Schedule\\Index.cshtml",
+              "ToolTip": "C:\\Users\\VivoPro15\\Desktop\\bv411\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\SportsGym\\Views\\Schedule\\Index.cshtml",
+              "RelativeToolTip": "Views\\Schedule\\Index.cshtml",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAAAEAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-17T16:57:56.326Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\VivoPro15\\Desktop\\bv411\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\SportsGym\\Views\\Schedule\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Views\\Schedule\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\VivoPro15\\Desktop\\bv411\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\SportsGym\\Views\\Schedule\\Edit.cshtml",
+              "RelativeToolTip": "Views\\Schedule\\Edit.cshtml",
+              "ViewState": "AgIAACQAAAAAAAAAAAAAAAEAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-17T16:59:00.098Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\VivoPro15\\Desktop\\bv411\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\SportsGym\\Views\\Schedule\\Create.cshtml",
+              "RelativeDocumentMoniker": "Views\\Schedule\\Create.cshtml",
+              "ToolTip": "C:\\Users\\VivoPro15\\Desktop\\bv411\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\SportsGym\\Views\\Schedule\\Create.cshtml",
+              "RelativeToolTip": "Views\\Schedule\\Create.cshtml",
+              "ViewState": "AgIAACoAAAAAAAAAAAAAAAEAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-17T16:58:40.55Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "EditTrainer.cshtml",
+              "DocumentMoniker": "C:\\Users\\VivoPro15\\Desktop\\bv411\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\SportsGym\\Views\\Profile\\EditTrainer.cshtml",
+              "RelativeDocumentMoniker": "Views\\Profile\\EditTrainer.cshtml",
+              "ToolTip": "C:\\Users\\VivoPro15\\Desktop\\bv411\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\SportsGym\\Views\\Profile\\EditTrainer.cshtml",
+              "RelativeToolTip": "Views\\Profile\\EditTrainer.cshtml",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAAAAEAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-17T11:45:21.974Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "EditClient.cshtml",
+              "DocumentMoniker": "C:\\Users\\VivoPro15\\Desktop\\bv411\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\SportsGym\\Views\\Profile\\EditClient.cshtml",
+              "RelativeDocumentMoniker": "Views\\Profile\\EditClient.cshtml",
+              "ToolTip": "C:\\Users\\VivoPro15\\Desktop\\bv411\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\SportsGym\\Views\\Profile\\EditClient.cshtml",
+              "RelativeToolTip": "Views\\Profile\\EditClient.cshtml",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAABEAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-17T11:44:59.408Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\VivoPro15\\Desktop\\bv411\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\SportsGym\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\VivoPro15\\Desktop\\bv411\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\SportsGym\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-17T09:49:56.673Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "GroupScheduleByHall.cshtml",
+              "DocumentMoniker": "C:\\Users\\VivoPro15\\Desktop\\bv411\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\SportsGym\\Views\\Home\\GroupScheduleByHall.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\GroupScheduleByHall.cshtml",
+              "ToolTip": "C:\\Users\\VivoPro15\\Desktop\\bv411\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\SportsGym\\Views\\Home\\GroupScheduleByHall.cshtml",
+              "RelativeToolTip": "Views\\Home\\GroupScheduleByHall.cshtml",
+              "ViewState": "AgIAADYAAAAAAAAAAAAAAAEAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-17T14:00:01.862Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Trainers.cshtml",
+              "DocumentMoniker": "C:\\Users\\VivoPro15\\Desktop\\bv411\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\SportsGym\\Views\\Admin\\Trainers.cshtml",
+              "RelativeDocumentMoniker": "Views\\Admin\\Trainers.cshtml",
+              "ToolTip": "C:\\Users\\VivoPro15\\Desktop\\bv411\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\SportsGym\\Views\\Admin\\Trainers.cshtml",
+              "RelativeToolTip": "Views\\Admin\\Trainers.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-17T09:51:34.829Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Schedule.cshtml",
+              "DocumentMoniker": "C:\\Users\\VivoPro15\\Desktop\\bv411\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\SportsGym\\Views\\Admin\\Schedule.cshtml",
+              "RelativeDocumentMoniker": "Views\\Admin\\Schedule.cshtml",
+              "ToolTip": "C:\\Users\\VivoPro15\\Desktop\\bv411\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\SportsGym\\Views\\Admin\\Schedule.cshtml",
+              "RelativeToolTip": "Views\\Admin\\Schedule.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-17T09:52:07.484Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "IndividualTrainings.cshtml",
+              "DocumentMoniker": "C:\\Users\\VivoPro15\\Desktop\\bv411\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\SportsGym\\Views\\Admin\\IndividualTrainings.cshtml",
+              "RelativeDocumentMoniker": "Views\\Admin\\IndividualTrainings.cshtml",
+              "ToolTip": "C:\\Users\\VivoPro15\\Desktop\\bv411\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\SportsGym\\Views\\Admin\\IndividualTrainings.cshtml",
+              "RelativeToolTip": "Views\\Admin\\IndividualTrainings.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-17T11:44:24.125Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Halls.cshtml",
+              "DocumentMoniker": "C:\\Users\\VivoPro15\\Desktop\\bv411\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\SportsGym\\Views\\Admin\\Halls.cshtml",
+              "RelativeDocumentMoniker": "Views\\Admin\\Halls.cshtml",
+              "ToolTip": "C:\\Users\\VivoPro15\\Desktop\\bv411\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\SportsGym\\Views\\Admin\\Halls.cshtml",
+              "RelativeToolTip": "Views\\Admin\\Halls.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-17T09:51:50.013Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "EditTrainer.cshtml",
+              "DocumentMoniker": "C:\\Users\\VivoPro15\\Desktop\\bv411\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\SportsGym\\Views\\Admin\\EditTrainer.cshtml",
+              "RelativeDocumentMoniker": "Views\\Admin\\EditTrainer.cshtml",
+              "ToolTip": "C:\\Users\\VivoPro15\\Desktop\\bv411\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\SportsGym\\Views\\Admin\\EditTrainer.cshtml",
+              "RelativeToolTip": "Views\\Admin\\EditTrainer.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-17T11:41:38.052Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "EditHall.cshtml",
+              "DocumentMoniker": "C:\\Users\\VivoPro15\\Desktop\\bv411\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\SportsGym\\Views\\Admin\\EditHall.cshtml",
+              "RelativeDocumentMoniker": "Views\\Admin\\EditHall.cshtml",
+              "ToolTip": "C:\\Users\\VivoPro15\\Desktop\\bv411\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\SportsGym\\Views\\Admin\\EditHall.cshtml",
+              "RelativeToolTip": "Views\\Admin\\EditHall.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-17T11:42:57.951Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "EditGroupTraining.cshtml",
+              "DocumentMoniker": "C:\\Users\\VivoPro15\\Desktop\\bv411\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\SportsGym\\Views\\Admin\\EditGroupTraining.cshtml",
+              "RelativeDocumentMoniker": "Views\\Admin\\EditGroupTraining.cshtml",
+              "ToolTip": "C:\\Users\\VivoPro15\\Desktop\\bv411\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\SportsGym\\Views\\Admin\\EditGroupTraining.cshtml",
+              "RelativeToolTip": "Views\\Admin\\EditGroupTraining.cshtml",
+              "ViewState": "AgIAACcAAAAAAAAAAAAAAAMAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-17T11:43:57.521Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "EditClient.cshtml",
+              "DocumentMoniker": "C:\\Users\\VivoPro15\\Desktop\\bv411\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\SportsGym\\Views\\Admin\\EditClient.cshtml",
+              "RelativeDocumentMoniker": "Views\\Admin\\EditClient.cshtml",
+              "ToolTip": "C:\\Users\\VivoPro15\\Desktop\\bv411\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\SportsGym\\Views\\Admin\\EditClient.cshtml",
+              "RelativeToolTip": "Views\\Admin\\EditClient.cshtml",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAAAEAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-17T11:42:21.912Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "CreateTrainer.cshtml",
+              "DocumentMoniker": "C:\\Users\\VivoPro15\\Desktop\\bv411\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\SportsGym\\Views\\Admin\\CreateTrainer.cshtml",
+              "RelativeDocumentMoniker": "Views\\Admin\\CreateTrainer.cshtml",
+              "ToolTip": "C:\\Users\\VivoPro15\\Desktop\\bv411\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\SportsGym\\Views\\Admin\\CreateTrainer.cshtml",
+              "RelativeToolTip": "Views\\Admin\\CreateTrainer.cshtml",
+              "ViewState": "AgIAACQAAAAAAAAAAAAAAAEAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-17T11:47:03.393Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "CreateGroupTraining.cshtml",
+              "DocumentMoniker": "C:\\Users\\VivoPro15\\Desktop\\bv411\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\SportsGym\\Views\\Admin\\CreateGroupTraining.cshtml",
+              "RelativeDocumentMoniker": "Views\\Admin\\CreateGroupTraining.cshtml",
+              "ToolTip": "C:\\Users\\VivoPro15\\Desktop\\bv411\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\SportsGym\\Views\\Admin\\CreateGroupTraining.cshtml",
+              "RelativeToolTip": "Views\\Admin\\CreateGroupTraining.cshtml",
+              "ViewState": "AgIAACcAAAAAAAAAAAAAAC8AAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-17T09:52:23.094Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Clients.cshtml",
+              "DocumentMoniker": "C:\\Users\\VivoPro15\\Desktop\\bv411\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\SportsGym\\Views\\Admin\\Clients.cshtml",
+              "RelativeDocumentMoniker": "Views\\Admin\\Clients.cshtml",
+              "ToolTip": "C:\\Users\\VivoPro15\\Desktop\\bv411\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\SportsGym\\Views\\Admin\\Clients.cshtml",
+              "RelativeToolTip": "Views\\Admin\\Clients.cshtml",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAAIAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-17T11:11:53.323Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "TrainerScheduleViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\VivoPro15\\Desktop\\bv411\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\SportsGym\\ViewModels\\TrainerScheduleViewModel.cs",
+              "RelativeDocumentMoniker": "ViewModels\\TrainerScheduleViewModel.cs",
+              "ToolTip": "C:\\Users\\VivoPro15\\Desktop\\bv411\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\SportsGym\\ViewModels\\TrainerScheduleViewModel.cs",
+              "RelativeToolTip": "ViewModels\\TrainerScheduleViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T13:57:14.008Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "MyTrainingsViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\VivoPro15\\Desktop\\bv411\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\SportsGym\\ViewModels\\MyTrainingsViewModel.cs",
+              "RelativeDocumentMoniker": "ViewModels\\MyTrainingsViewModel.cs",
+              "ToolTip": "C:\\Users\\VivoPro15\\Desktop\\bv411\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\SportsGym\\ViewModels\\MyTrainingsViewModel.cs",
+              "RelativeToolTip": "ViewModels\\MyTrainingsViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T09:53:14.463Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "GroupScheduleViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\VivoPro15\\Desktop\\bv411\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\SportsGym\\ViewModels\\GroupScheduleViewModel.cs",
+              "RelativeDocumentMoniker": "ViewModels\\GroupScheduleViewModel.cs",
+              "ToolTip": "C:\\Users\\VivoPro15\\Desktop\\bv411\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\SportsGym\\ViewModels\\GroupScheduleViewModel.cs",
+              "RelativeToolTip": "ViewModels\\GroupScheduleViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T09:52:58.168Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "EditTrainerProfileViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\VivoPro15\\Desktop\\bv411\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\SportsGym\\ViewModels\\EditTrainerProfileViewModel.cs",
+              "RelativeDocumentMoniker": "ViewModels\\EditTrainerProfileViewModel.cs",
+              "ToolTip": "C:\\Users\\VivoPro15\\Desktop\\bv411\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\SportsGym\\ViewModels\\EditTrainerProfileViewModel.cs",
+              "RelativeToolTip": "ViewModels\\EditTrainerProfileViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T11:08:46.505Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "EditClientProfileViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\VivoPro15\\Desktop\\bv411\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\SportsGym\\ViewModels\\EditClientProfileViewModel.cs",
+              "RelativeDocumentMoniker": "ViewModels\\EditClientProfileViewModel.cs",
+              "ToolTip": "C:\\Users\\VivoPro15\\Desktop\\bv411\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\SportsGym\\ViewModels\\EditClientProfileViewModel.cs",
+              "RelativeToolTip": "ViewModels\\EditClientProfileViewModel.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAmwBQAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T11:08:25.784Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "CreateTrainerViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\VivoPro15\\Desktop\\bv411\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\SportsGym\\ViewModels\\CreateTrainerViewModel.cs",
+              "RelativeDocumentMoniker": "ViewModels\\CreateTrainerViewModel.cs",
+              "ToolTip": "C:\\Users\\VivoPro15\\Desktop\\bv411\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\SportsGym\\ViewModels\\CreateTrainerViewModel.cs",
+              "RelativeToolTip": "ViewModels\\CreateTrainerViewModel.cs",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAAADIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T11:49:13.364Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "AvailableSlotViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\VivoPro15\\Desktop\\bv411\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\SportsGym\\ViewModels\\AvailableSlotViewModel.cs",
+              "RelativeDocumentMoniker": "ViewModels\\AvailableSlotViewModel.cs",
+              "ToolTip": "C:\\Users\\VivoPro15\\Desktop\\bv411\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\SportsGym\\ViewModels\\AvailableSlotViewModel.cs",
+              "RelativeToolTip": "ViewModels\\AvailableSlotViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T14:09:03.47Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "DummyEmailSender.cs",
+              "DocumentMoniker": "C:\\Users\\VivoPro15\\Desktop\\bv411\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\SportsGym\\Services\\DummyEmailSender.cs",
+              "RelativeDocumentMoniker": "Services\\DummyEmailSender.cs",
+              "ToolTip": "C:\\Users\\VivoPro15\\Desktop\\bv411\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\SportsGym\\Services\\DummyEmailSender.cs",
+              "RelativeToolTip": "Services\\DummyEmailSender.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T12:39:27.352Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "Trainer.cs",
+              "DocumentMoniker": "C:\\Users\\VivoPro15\\Desktop\\bv411\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\SportsGym\\Models\\Trainer.cs",
+              "RelativeDocumentMoniker": "Models\\Trainer.cs",
+              "ToolTip": "C:\\Users\\VivoPro15\\Desktop\\bv411\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\SportsGym\\Models\\Trainer.cs",
+              "RelativeToolTip": "Models\\Trainer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T09:42:02.321Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "IndividualTraining.cs",
+              "DocumentMoniker": "C:\\Users\\VivoPro15\\Desktop\\bv411\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\SportsGym\\Models\\IndividualTraining.cs",
+              "RelativeDocumentMoniker": "Models\\IndividualTraining.cs",
+              "ToolTip": "C:\\Users\\VivoPro15\\Desktop\\bv411\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\SportsGym\\Models\\IndividualTraining.cs",
+              "RelativeToolTip": "Models\\IndividualTraining.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T09:43:37.643Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "GymHall.cs",
+              "DocumentMoniker": "C:\\Users\\VivoPro15\\Desktop\\bv411\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\SportsGym\\Models\\GymHall.cs",
+              "RelativeDocumentMoniker": "Models\\GymHall.cs",
+              "ToolTip": "C:\\Users\\VivoPro15\\Desktop\\bv411\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\SportsGym\\Models\\GymHall.cs",
+              "RelativeToolTip": "Models\\GymHall.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T09:42:53.268Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "GroupTrainingRegistration.cs",
+              "DocumentMoniker": "C:\\Users\\VivoPro15\\Desktop\\bv411\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\SportsGym\\Models\\GroupTrainingRegistration.cs",
+              "RelativeDocumentMoniker": "Models\\GroupTrainingRegistration.cs",
+              "ToolTip": "C:\\Users\\VivoPro15\\Desktop\\bv411\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\SportsGym\\Models\\GroupTrainingRegistration.cs",
+              "RelativeToolTip": "Models\\GroupTrainingRegistration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T09:43:57.553Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "GroupTraining.cs",
+              "DocumentMoniker": "C:\\Users\\VivoPro15\\Desktop\\bv411\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\SportsGym\\Models\\GroupTraining.cs",
+              "RelativeDocumentMoniker": "Models\\GroupTraining.cs",
+              "ToolTip": "C:\\Users\\VivoPro15\\Desktop\\bv411\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\SportsGym\\Models\\GroupTraining.cs",
+              "RelativeToolTip": "Models\\GroupTraining.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T09:43:14.63Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "Client.cs",
+              "DocumentMoniker": "C:\\Users\\VivoPro15\\Desktop\\bv411\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\SportsGym\\Models\\Client.cs",
+              "RelativeDocumentMoniker": "Models\\Client.cs",
+              "ToolTip": "C:\\Users\\VivoPro15\\Desktop\\bv411\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\SportsGym\\Models\\Client.cs",
+              "RelativeToolTip": "Models\\Client.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T09:41:36.109Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "ApplicationUser.cs",
+              "DocumentMoniker": "C:\\Users\\VivoPro15\\Desktop\\bv411\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\SportsGym\\Models\\ApplicationUser.cs",
+              "RelativeDocumentMoniker": "Models\\ApplicationUser.cs",
+              "ToolTip": "C:\\Users\\VivoPro15\\Desktop\\bv411\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\SportsGym\\Models\\ApplicationUser.cs",
+              "RelativeToolTip": "Models\\ApplicationUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T09:41:04.032Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "AdminStaff.cs",
+              "DocumentMoniker": "C:\\Users\\VivoPro15\\Desktop\\bv411\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\SportsGym\\Models\\AdminStaff.cs",
+              "RelativeDocumentMoniker": "Models\\AdminStaff.cs",
+              "ToolTip": "C:\\Users\\VivoPro15\\Desktop\\bv411\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\SportsGym\\Models\\AdminStaff.cs",
+              "RelativeToolTip": "Models\\AdminStaff.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T09:42:34.299Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "ApplicationDbContextModelSnapshot.cs",
+              "DocumentMoniker": "C:\\Users\\VivoPro15\\Desktop\\bv411\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\SportsGym\\Migrations\\ApplicationDbContextModelSnapshot.cs",
+              "RelativeDocumentMoniker": "Migrations\\ApplicationDbContextModelSnapshot.cs",
+              "ToolTip": "C:\\Users\\VivoPro15\\Desktop\\bv411\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\SportsGym\\Migrations\\ApplicationDbContextModelSnapshot.cs",
+              "RelativeToolTip": "Migrations\\ApplicationDbContextModelSnapshot.cs",
+              "ViewState": "AgIAAFACAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-18T10:50:14.711Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "20260417103729_FixCascadeDelete.cs",
+              "DocumentMoniker": "C:\\Users\\VivoPro15\\Desktop\\bv411\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\SportsGym\\Migrations\\20260417103729_FixCascadeDelete.cs",
+              "RelativeDocumentMoniker": "Migrations\\20260417103729_FixCascadeDelete.cs",
+              "ToolTip": "C:\\Users\\VivoPro15\\Desktop\\bv411\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\SportsGym\\Migrations\\20260417103729_FixCascadeDelete.cs",
+              "RelativeToolTip": "Migrations\\20260417103729_FixCascadeDelete.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-18T10:50:11.211Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "20260417102716_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\VivoPro15\\Desktop\\bv411\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\SportsGym\\Migrations\\20260417102716_InitialCreate.cs",
+              "RelativeDocumentMoniker": "Migrations\\20260417102716_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\VivoPro15\\Desktop\\bv411\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\SportsGym\\Migrations\\20260417102716_InitialCreate.cs",
+              "RelativeToolTip": "Migrations\\20260417102716_InitialCreate.cs",
+              "ViewState": "AgIAAMYBAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-18T10:50:00.026Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "20260417141254_AddBookingFunctionality.cs",
+              "DocumentMoniker": "C:\\Users\\VivoPro15\\Desktop\\bv411\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\SportsGym\\Migrations\\20260417141254_AddBookingFunctionality.cs",
+              "RelativeDocumentMoniker": "Migrations\\20260417141254_AddBookingFunctionality.cs",
+              "ToolTip": "C:\\Users\\VivoPro15\\Desktop\\bv411\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\SportsGym\\Migrations\\20260417141254_AddBookingFunctionality.cs",
+              "RelativeToolTip": "Migrations\\20260417141254_AddBookingFunctionality.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T14:12:54.869Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "TrainerController.cs",
+              "DocumentMoniker": "C:\\Users\\VivoPro15\\Desktop\\bv411\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\SportsGym\\Controllers\\TrainerController.cs",
+              "RelativeDocumentMoniker": "Controllers\\TrainerController.cs",
+              "ToolTip": "C:\\Users\\VivoPro15\\Desktop\\bv411\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\SportsGym\\Controllers\\TrainerController.cs",
+              "RelativeToolTip": "Controllers\\TrainerController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T09:48:14.508Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "TrainingController.cs",
+              "DocumentMoniker": "C:\\Users\\VivoPro15\\Desktop\\bv411\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\SportsGym\\Controllers\\TrainingController.cs",
+              "RelativeDocumentMoniker": "Controllers\\TrainingController.cs",
+              "ToolTip": "C:\\Users\\VivoPro15\\Desktop\\bv411\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\SportsGym\\Controllers\\TrainingController.cs",
+              "RelativeToolTip": "Controllers\\TrainingController.cs",
+              "ViewState": "AgIAAOoAAAAAAAAAAAAAALcAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T09:45:53.715Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\VivoPro15\\Desktop\\bv411\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\SportsGym\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "Data\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\VivoPro15\\Desktop\\bv411\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\SportsGym\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T09:44:30.54Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "DbInitializer.cs",
+              "DocumentMoniker": "C:\\Users\\VivoPro15\\Desktop\\bv411\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\SportsGym\\Data\\DbInitializer.cs",
+              "RelativeDocumentMoniker": "Data\\DbInitializer.cs",
+              "ToolTip": "C:\\Users\\VivoPro15\\Desktop\\bv411\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\SportsGym\\Data\\DbInitializer.cs",
+              "RelativeToolTip": "Data\\DbInitializer.cs",
+              "ViewState": "AgIAAFEAAAAAAAAAAAAAAFcAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T09:45:07.628Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "ScheduleController.cs",
+              "DocumentMoniker": "C:\\Users\\VivoPro15\\Desktop\\bv411\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\SportsGym\\Controllers\\ScheduleController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ScheduleController.cs",
+              "ToolTip": "C:\\Users\\VivoPro15\\Desktop\\bv411\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\SportsGym\\Controllers\\ScheduleController.cs",
+              "RelativeToolTip": "Controllers\\ScheduleController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T16:57:15.194Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "ProfileController.cs",
+              "DocumentMoniker": "C:\\Users\\VivoPro15\\Desktop\\bv411\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\SportsGym\\Controllers\\ProfileController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ProfileController.cs",
+              "ToolTip": "C:\\Users\\VivoPro15\\Desktop\\bv411\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\SportsGym\\Controllers\\ProfileController.cs",
+              "RelativeToolTip": "Controllers\\ProfileController.cs",
+              "ViewState": "AgIAAHIAAAAAAAAAAAAAAH8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T11:09:14.202Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\VivoPro15\\Desktop\\bv411\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\SportsGym\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\VivoPro15\\Desktop\\bv411\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\SportsGym\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACkAAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T09:47:50.507Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "AdminController.cs",
+              "DocumentMoniker": "C:\\Users\\VivoPro15\\Desktop\\bv411\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\SportsGym\\Controllers\\AdminController.cs",
+              "RelativeDocumentMoniker": "Controllers\\AdminController.cs",
+              "ToolTip": "C:\\Users\\VivoPro15\\Desktop\\bv411\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\SportsGym\\Controllers\\AdminController.cs",
+              "RelativeToolTip": "Controllers\\AdminController.cs",
+              "ViewState": "AgIAAGABAAAAAAAAAAAAAIcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T09:48:23.799Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "C:\\Users\\VivoPro15\\Desktop\\bv411\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\SportsGym\\Areas\\Identity\\Pages\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Identity\\Pages\\_ViewStart.cshtml",
+              "ToolTip": "C:\\Users\\VivoPro15\\Desktop\\bv411\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\SportsGym\\Areas\\Identity\\Pages\\_ViewStart.cshtml",
+              "RelativeToolTip": "Areas\\Identity\\Pages\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-18T10:47:17.659Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\VivoPro15\\Desktop\\bv411\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\SportsGym\\Areas\\Identity\\Pages\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Identity\\Pages\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\VivoPro15\\Desktop\\bv411\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\SportsGym\\Areas\\Identity\\Pages\\_ViewImports.cshtml",
+              "RelativeToolTip": "Areas\\Identity\\Pages\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-18T10:47:16.374Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 61,
+              "Title": "_ValidationScriptsPartial.cshtml",
+              "DocumentMoniker": "C:\\Users\\VivoPro15\\Desktop\\bv411\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\SportsGym\\Areas\\Identity\\Pages\\_ValidationScriptsPartial.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Identity\\Pages\\_ValidationScriptsPartial.cshtml",
+              "ToolTip": "C:\\Users\\VivoPro15\\Desktop\\bv411\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\SportsGym\\Areas\\Identity\\Pages\\_ValidationScriptsPartial.cshtml",
+              "RelativeToolTip": "Areas\\Identity\\Pages\\_ValidationScriptsPartial.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-18T10:47:14.233Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 64,
+              "Title": "Logout.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\VivoPro15\\Desktop\\bv411\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\SportsGym\\Areas\\Identity\\Pages\\Account\\Logout.cshtml.cs",
+              "RelativeDocumentMoniker": "Areas\\Identity\\Pages\\Account\\Logout.cshtml.cs",
+              "ToolTip": "C:\\Users\\VivoPro15\\Desktop\\bv411\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\SportsGym\\Areas\\Identity\\Pages\\Account\\Logout.cshtml.cs",
+              "RelativeToolTip": "Areas\\Identity\\Pages\\Account\\Logout.cshtml.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAAACEAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-18T10:46:41.159Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 65,
+              "Title": "Logout.cshtml",
+              "DocumentMoniker": "C:\\Users\\VivoPro15\\Desktop\\bv411\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\SportsGym\\Areas\\Identity\\Pages\\Account\\Logout.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Identity\\Pages\\Account\\Logout.cshtml",
+              "ToolTip": "C:\\Users\\VivoPro15\\Desktop\\bv411\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\SportsGym\\Areas\\Identity\\Pages\\Account\\Logout.cshtml",
+              "RelativeToolTip": "Areas\\Identity\\Pages\\Account\\Logout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-18T10:45:47.658Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 66,
+              "Title": "Login.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\VivoPro15\\Desktop\\bv411\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\SportsGym\\Areas\\Identity\\Pages\\Account\\Login.cshtml.cs",
+              "RelativeDocumentMoniker": "Areas\\Identity\\Pages\\Account\\Login.cshtml.cs",
+              "ToolTip": "C:\\Users\\VivoPro15\\Desktop\\bv411\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\SportsGym\\Areas\\Identity\\Pages\\Account\\Login.cshtml.cs",
+              "RelativeToolTip": "Areas\\Identity\\Pages\\Account\\Login.cshtml.cs",
+              "ViewState": "AgIAAF0AAAAAAAAAAAAAAGkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T17:33:50.71Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 63,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "C:\\Users\\VivoPro15\\Desktop\\bv411\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\SportsGym\\Areas\\Identity\\Pages\\Account\\Register.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Identity\\Pages\\Account\\Register.cshtml",
+              "ToolTip": "C:\\Users\\VivoPro15\\Desktop\\bv411\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\SportsGym\\Areas\\Identity\\Pages\\Account\\Register.cshtml",
+              "RelativeToolTip": "Areas\\Identity\\Pages\\Account\\Register.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACwAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-17T09:55:53.861Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 62,
+              "Title": "Register.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\VivoPro15\\Desktop\\bv411\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\SportsGym\\Areas\\Identity\\Pages\\Account\\Register.cshtml.cs",
+              "RelativeDocumentMoniker": "Areas\\Identity\\Pages\\Account\\Register.cshtml.cs",
+              "ToolTip": "C:\\Users\\VivoPro15\\Desktop\\bv411\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\SportsGym\\Areas\\Identity\\Pages\\Account\\Register.cshtml.cs",
+              "RelativeToolTip": "Areas\\Identity\\Pages\\Account\\Register.cshtml.cs",
+              "ViewState": "AgIAAKgAAAAAAAAAAAAAAJoAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T09:55:58.905Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 68,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\VivoPro15\\Desktop\\bv411\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\SportsGym\\Areas\\Identity\\Pages\\Account\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Identity\\Pages\\Account\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\VivoPro15\\Desktop\\bv411\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\SportsGym\\Areas\\Identity\\Pages\\Account\\_ViewImports.cshtml",
+              "RelativeToolTip": "Areas\\Identity\\Pages\\Account\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-18T10:45:18.653Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 67,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\Users\\VivoPro15\\Desktop\\bv411\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\SportsGym\\Areas\\Identity\\Pages\\Account\\Login.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Identity\\Pages\\Account\\Login.cshtml",
+              "ToolTip": "C:\\Users\\VivoPro15\\Desktop\\bv411\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\SportsGym\\Areas\\Identity\\Pages\\Account\\Login.cshtml",
+              "RelativeToolTip": "Areas\\Identity\\Pages\\Account\\Login.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACgAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-17T17:30:22.192Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 69,
+              "Title": "SportsGym.csproj",
+              "DocumentMoniker": "C:\\Users\\VivoPro15\\Desktop\\bv411\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\SportsGym\\SportsGym.csproj",
+              "RelativeDocumentMoniker": "SportsGym.csproj",
+              "ToolTip": "C:\\Users\\VivoPro15\\Desktop\\bv411\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\SportsGym\\SportsGym.csproj",
+              "RelativeToolTip": "SportsGym.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-04-17T12:20:38.866Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 70,
+              "Title": "SportsGym.AssemblyInfo.cs",
+              "DocumentMoniker": "C:\\Users\\VivoPro15\\Desktop\\bv411\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\SportsGym\\obj\\Debug\\net8.0\\SportsGym.AssemblyInfo.cs",
+              "RelativeDocumentMoniker": "obj\\Debug\\net8.0\\SportsGym.AssemblyInfo.cs",
+              "ToolTip": "C:\\Users\\VivoPro15\\Desktop\\bv411\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\SportsGym\\obj\\Debug\\net8.0\\SportsGym.AssemblyInfo.cs",
+              "RelativeToolTip": "obj\\Debug\\net8.0\\SportsGym.AssemblyInfo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T09:58:39.224Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 71,
+              "Title": "ScaffoldingReadMe.txt",
+              "DocumentMoniker": "C:\\Users\\VivoPro15\\Desktop\\bv411\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\SportsGym\\ScaffoldingReadMe.txt",
+              "RelativeDocumentMoniker": "ScaffoldingReadMe.txt",
+              "ToolTip": "C:\\Users\\VivoPro15\\Desktop\\bv411\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\SportsGym\\ScaffoldingReadMe.txt",
+              "RelativeToolTip": "ScaffoldingReadMe.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2026-04-17T12:11:07.424Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 72,
+              "Title": "SportsGym",
+              "DocumentMoniker": "C:\\Users\\VivoPro15\\Desktop\\bv411\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\SportsGym\\SportsGym.csproj",
+              "RelativeDocumentMoniker": "SportsGym.csproj",
+              "ToolTip": "C:\\Users\\VivoPro15\\Desktop\\bv411\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (2)\\SportsGym\\SportsGym.csproj",
+              "RelativeToolTip": "SportsGym.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-04-17T10:13:47.333Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

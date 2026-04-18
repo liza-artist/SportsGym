@@ -1,0 +1,30 @@
+﻿@using SportsGym.Models
+@model List<GymHall>
+@{
+    ViewData["Title"] = "Залы";
+}
+<h2>Залы</h2>
+<form asp-action="CreateHall" method="post" class="row g-3 mb-3">
+    <div class="col-auto"><input type="text" name="Name" class="form-control" placeholder="Название" required /></div>
+    <div class="col-auto"><input type="number" name="Capacity" class="form-control" placeholder="Вместимость" required /></div>
+    <div class="col-auto"><button type="submit" class="btn btn-primary">Добавить</button></div>
+</form>
+<table class="table">
+    <thead><tr><th>Название</th><th>Вместимость</th><th></th></tr></thead>
+    <tbody>
+        @foreach (var hall in Model)
+        {
+            <tr>
+                <td>@hall.Name</td>
+                <td>@hall.Capacity</td>
+                <td>
+                    <a asp-action="EditHall" asp-route-id="@hall.Id" class="btn btn-sm btn-warning">Ред.</a>
+                    <form asp-action="DeleteHall" method="post" style="display:inline">
+                        <input type="hidden" name="id" value="@hall.Id" />
+                        <button type="submit" class="btn btn-sm btn-danger" onclick="return confirm('Удалить зал?')">Уд.</button>
+                    </form>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

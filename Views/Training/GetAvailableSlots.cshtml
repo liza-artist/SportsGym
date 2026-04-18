@@ -1,0 +1,47 @@
+﻿@using SportsGym.Models
+@using SportsGym.ViewModels
+@model List<AvailableSlotViewModel>
+@{
+    ViewData["Title"] = "Свободное время тренера";
+    var trainer = ViewBag.Trainer as Trainer;
+    var selectedDate = (DateTime)ViewBag.SelectedDate;
+}
+<h2>Свободное время тренера @trainer?.User.FullName</h2>
+<p>Специализация: @trainer?.Specialization</p>
+
+<form method="get" class="mb-3">
+    <label>Дата:</label>
+    <input type="date" name="date" value="@selectedDate.ToString("yyyy-MM-dd")" />
+    <button type="submit" class="btn btn-secondary">Показать</button>
+</form>
+
+@if (!Model.Any())
+{
+    <p>На выбранную дату нет свободных часов.</p>
+}
+else
+{
+    <table class="table">
+        <thead>
+            <tr><th>Время</th><th>Длительность</th><th></th></tr>
+        </thead>
+        <tbody>
+            @foreach (var slot in Model)
+            {
+                <tr>
+                    <td>@slot.DateTime.ToString("HH:mm")</td>
+                    <td>@slot.DurationMinutes мин.</td>
+                    <td>
+                        <form asp-action="BookSlot" method="post">
+                            <input type="hidden" name="trainerId" value="@slot.TrainerId" />
+                            <input type="hidden" name="dateTime" value="@slot.DateTime.ToString("yyyy-MM-ddTHH:mm:ss")" />
+                            <input type="hidden" name="durationMinutes" value="@slot.DurationMinutes" />
+                            <button type="submit" class="btn btn-success">Записаться</button>
+                        </form>
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+}
+<a asp-action="BookTrainer" class="btn btn-secondary">← Выбрать другого тренера</a>
